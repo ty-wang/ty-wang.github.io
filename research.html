@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research program | Tianyu Wang, Georgia Tech</title>
+<meta name="description" content="Tianyu Wang is a postdoctoral researcher at Georgia Tech who studies mechanical intelligence: how a robot's body and the physics of its environment can do part of the thinking. On the 2026-27 faculty job market.">
+<meta name="author" content="Tianyu Wang">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Tianyu Wang | Mechanical Intelligence and Robotics">
+<meta property="og:description" content="Robots whose bodies and environments do part of the thinking. Postdoctoral researcher, CRAB Lab, Georgia Tech.">
+<meta property="og:image" content="https://ty-wang.github.io/images/og.jpg">
+<meta property="og:url" content="https://ty-wang.github.io/research.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/gt-logo-black.png">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=20261214b">
+</head>
+<body class="subpage">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav scrolled" id="top">
+  <div class="wrap navin">
+    <a class="brand" href="index.html">Tianyu Wang</a>
+    <button class="menubtn" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <nav id="navlinks" aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="index.html#news">News</a>
+      <a href="research.html" class="on" aria-current="page">Research</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#mentoring">Mentoring</a>
+      <a href="index.html#service">Service</a>
+      <a class="cv" href="data/CV_Tianyu_Wang.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<!-- ============================== Research ============================== -->
+<section id="research" class="sec rpage">
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Tianyu Wang</a></p>
+    <h1 class="ptitle">Research program</h1>
+    <div class="intro">
+      <div class="introtext">
+        <p class="big">Robots are most needed where they still cannot go: rubble after an earthquake, flooded culverts, muddy crop rows, mangrove roots, and the surf zone where sand becomes water.</p>
+        <p>Foundation models and learned controllers are quickly giving robots better brains, but in these places the body sets the limits of what a robot can do. Every contact with rubble, mud, roots, or turbulent water must be sensed, modeled, and corrected by computation, which makes moving and acting brittle, energy intensive, and difficult to scale.</p>
+        <p>My research addresses the other half of the problem: <strong>how can a robot's body and the physics of its environment do part of the thinking, so that robots need less sensing, computation, and energy to work where they are needed most?</strong> Mechanical intelligence treats the environment as a computational resource. Frictional anisotropy, granular yielding, and flow can stabilize, steer, or adapt a body in ways that would otherwise require sensing and control.</p>
+        <p>My long-term vision is a <strong>generalizable, physics-informed framework for embodied autonomy</strong>, in which mechanical intelligence provides a robust foundation of physical interaction, and computational intelligence, from local reflexes to foundation models, contributes abstraction, coordination, and generalization. Three aims build toward it.</p>
+        <ol class="aimnav">
+          <li><a class="a1" href="#aim1"><span>Aim 1</span>Mechanical intelligence, from emergent behaviors to general principles</a></li>
+          <li><a class="a2" href="#aim2"><span>Aim 2</span>Cross-media mechanisms for multi-terrain, multi-modal, multi-scale capability</a></li>
+          <li><a class="a3" href="#aim3"><span>Aim 3</span>Hierarchical, minimal computation on mechanically intelligent bodies</a></li>
+        </ol>
+      </div>
+      <figure class="overview">
+        <div class="ovwrap">
+          <button type="button" class="zoom" data-src="images/research/overview.webp" data-alt="Research overview: three aims of mechanical intelligence, surrounded by terrestrial, aquatic, subterranean and extraterrestrial, and micro-scale applications" aria-label="Enlarge research overview figure">
+            <img src="images/research/overview.webp" width="1500" height="1408" alt="Research overview: Aim 1, robots with mechanical intelligence, at the center; Aim 2, multi-terrain multi-modal capability, above; Aim 3, embodied autonomy toward applications, below. Applications surround them: search and rescue, agriculture, facility inspection, home assistance, cave, glacier and desert exploration, soil sensing, aquaculture, wetland monitoring, pollution cleanup, deep-sea exploration, microassembly, clot removal, drug delivery, and small-animal survey." loading="lazy">
+          </button>
+          <a class="hot h1" href="#aim1" aria-label="Go to Aim 1"></a>
+          <a class="hot h2" href="#aim2" aria-label="Go to Aim 2"></a>
+          <a class="hot h3" href="#aim3" aria-label="Go to Aim 3"></a>
+        </div>
+        <figcaption>The three aims form a loop, and the applications around it set the demands. Select an aim in the figure to read about it. <button type="button" class="zoom textbtn" data-src="images/research/overview.webp" data-alt="Research overview figure">Enlarge figure</button></figcaption>
+      </figure>
+    </div>
+
+    <!-- Aim 1 -->
+    <article class="aim a1" id="aim1">
+      <header class="aimhead">
+        <p class="aimno">Aim 1</p>
+        <h3>Mechanical intelligence, from emergent behaviors to general principles</h3>
+        <p class="q">Which body does an environment and a task call for?</p>
+      </header>
+      <div class="aimgrid">
+        <div class="aimtext">
+          <p>Every environment and task places demands on a body: a field of posts demands a body that yields without jamming, and shoving debris demands one that stays stiff where it pushes. Yet each robot is still tuned by intuition and trial and error. Morphology sets the <em>contact geometry</em>, materials set the <em>compliance placement</em>, and mechanics sets the <em>force response</em>. Behaviors such as sliding past an obstacle emerge from all three.</p>
+          <h4>What I have shown</h4>
+          <p>In limbless robots, mechanical intelligence simplifies control: body compliance and contact geometry give obstacle-aided progression with minimal sensing <a class="cite" href="index.html#pub-wang2023mechanical">Science Robotics 2023</a>. Anisotropic compliance makes sidewinding reliable in obstacle fields where a stiff body fails <a class="cite" href="index.html#pub-kojouharov2024anisotropic">ICRA 2024</a>, and the same principles carry to a shape-changing robot with rolling joints <a class="cite" href="index.html#pub-dortilus2026morphing">IROS 2026</a>. Beyond limbless robots, I developed multi-legged systems inspired by centipedes <a class="cite" href="index.html#pub-chong2023multilegged">Science 2023</a> and lizards <a class="cite" href="index.html#pub-chong2022coordinating">PNAS 2022</a> with mechanically generated gaits.</p>
+          <h4>What comes next</h4>
+          <p>Building on our perspective on mechanical intelligence <a class="cite" href="index.html#pub-yang2026toward">Adv. Robot. Res. 2026</a>, I will distill the principles that link morphology, materials, mechanics, and environmental physics into <strong>design maps</strong>: a few descriptors of the environment and the task, mapped to the body properties that work there. A principle counts only if it transfers across body plans. Projects range from artificial muscles and tendons built from soft functional materials to <strong>inverse design</strong> of bodies that have never been built.</p>
+          <p class="deliver">Deliverable: open design maps and a design tool for choosing a body.</p>
+        </div>
+        <div class="aimmedia">
+          <figure class="panel"><img src="images/research/aim1.webp" width="712" height="726" alt="Aim 1 diagram: morphology, materials, and mechanics couple with the environment through contact geometry, compliance placement, and force response to produce emergent behaviors." loading="lazy"></figure>
+          <figure class="clip">
+            <video muted loop playsinline preload="none" poster="images/posters/wang2023mechanical.jpg" data-src="videos/wang2023mechanical.mp4"></video>
+            <figcaption>MILR crosses a rubble field open loop, with no prior knowledge of the terrain, and moves through a post lattice like the nematode <em>C. elegans</em>.</figcaption>
+          </figure>
+          <figure class="clip">
+            <video muted loop playsinline preload="none" poster="images/posters/chong2023multilegged.jpg" data-src="videos/chong2023multilegged.mp4"></video>
+            <figcaption>A centipede-like robot carries matter over noisy terrain using redundancy in its legs.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- Aim 2 -->
+    <article class="aim a2" id="aim2">
+      <header class="aimhead">
+        <p class="aimno">Aim 2</p>
+        <h3>Cross-media mechanisms for multi-terrain, multi-modal, multi-scale capability</h3>
+        <p class="q">Which mechanisms carry across media, which must change, and how can a robot change with them?</p>
+      </header>
+      <div class="aimgrid">
+        <div class="aimtext">
+          <p>Real environments do not stay fixed: dry sand turns wet, soil turns to mud, and rubble gives way to water. Aim 2 follows one body across many media. The work runs as a cycle: <em>robophysics experiments</em> in controlled versions of complex media, <em>modeling</em> with resistive force theory, geometric mechanics, and digital twins, <em>control optimization</em> in the low-dimensional space the models reveal, and <em>adaptive design</em> that makes the body tunable in operation.</p>
+          <h4>What I have shown</h4>
+          <p>In heterogeneous terrain, I created predictive models of turning <a class="cite" href="index.html#pub-wang2020omega">IROS 2020</a> <a class="cite" href="index.html#pub-wang2022generalized">ICRA 2022</a> and gaits that exploit obstacle contacts <a class="cite" href="index.html#pub-chong2023gait">RSS 2023</a>. In granular media, I showed that simple vibrating objects propel themselves robustly <a class="cite" href="index.html#pub-liu2024robust">Front. Robot. AI 2024</a>, modeled optimal swimming with body compliance <a class="cite" href="index.html#pub-lin2026optimal">PR Applied 2026</a>, and introduced optimization frameworks for sidewinding <a class="cite" href="index.html#pub-chong2021frequency">IJRR 2021</a> <a class="cite" href="index.html#pub-chong2023optimizing">IJRR 2023</a>.</p>
+          <p>My work also recognized a regime few studies have touched: <strong>hydro-clutter</strong>, water crowded with roots, debris, and rubble. Mechanical intelligence carries over to water with an important difference. Compliance still lets a body pass through clutter without sensing, but only within a range of undulation speeds, because inertia now matters. That finding led to joints that tune their own compliance, buoyancy control, and AquaMILR, a limbless robot that swims among real mangrove roots <a class="cite" href="index.html#pub-wang2025aquamilr">ICRA 2025</a> <a class="cite" href="index.html#pub-fernandez2025aquamilr+">ICRA 2025</a> <a class="cite" href="index.html#pub-wang2026three">Science Robotics, in revision</a>.</p>
+          <h4>What comes next</h4>
+          <p>I will carry these mechanisms toward robots that are multi-terrain, multi-modal, and multi-scale: describing terrestrial and aquatic clutter with the same descriptors to build an <strong>amphibious robot</strong> that moves efficiently through both, then testing whether compliance can turn collisions into deflections for flying robots in <strong>aero-clutter</strong>, and moving to smaller sizes and media with complex rheology, toward health applications in confined, fluid-filled spaces in the body.</p>
+          <p class="deliver">Deliverable: validated cross-media models, digital twins, and amphibious robot platforms.</p>
+        </div>
+        <div class="aimmedia">
+          <figure class="panel"><img src="images/research/aim2.webp" width="714" height="726" alt="Aim 2 diagram: a cycle of robophysics experiments, modeling and digital twins, control optimization, and adaptive design across real-world and lab-model complex environments." loading="lazy"></figure>
+          <figure class="clip">
+            <video muted loop playsinline preload="none" poster="images/posters/wang2026aquamilr.jpg" data-src="videos/wang2026aquamilr.mp4"></video>
+            <figcaption>AquaMILR navigates open loop among mangrove roots.</figcaption>
+          </figure>
+          <figure class="clip">
+            <video muted loop playsinline preload="none" poster="images/posters/liu2024robust.jpg" data-src="videos/liu2024robust.mp4"></video>
+            <figcaption>Vibrating cubes propel and maneuver robustly in sand with simple vibration.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- Aim 3 -->
+    <article class="aim a3" id="aim3">
+      <header class="aimhead">
+        <p class="aimno">Aim 3</p>
+        <h3>Hierarchical, minimal computation on mechanically intelligent bodies for real-world tasks</h3>
+        <p class="q">What should computation do once the body is doing its share?</p>
+      </header>
+      <div class="aimgrid">
+        <div class="aimtext">
+          <p>Aim 3 develops computational intelligence that exploits and complements mechanical intelligence. I organize computation in layers on increasing timescales, with the principle of <strong>minimal computation</strong>: each layer does only what the layers below it cannot. Local reflexes and contact feedback respond within milliseconds, meta-level policies select and switch among mechanically intelligent behaviors over seconds, and foundation models such as vision-language-action and world models set task goals over minutes. Reinforcement learning optimizes control for the body it is given; I will make the body part of what is learned, turning quantified mechanical intelligence into differentiable parameters.</p>
+          <h4>What I have shown</h4>
+          <p>Simple contact-triggered rules improve traversal in clutter <a class="cite" href="index.html#pub-wang2023mechanical">Science Robotics 2023</a>, contact feedback guides obstacle-aided navigation of snake robots <a class="cite" href="index.html#pub-wang2020directional">ACC 2020</a>, a robust antenna gives a multi-legged robot tactile feedback <a class="cite" href="index.html#pub-xu2026antenna">IROS 2026</a>, and visual estimates of environmental density let limbless robots choose between pushing through, rerouting, and switching modes <a class="cite" href="index.html#pub-sartoretti2021autonomous">ICRA 2021</a>.</p>
+          <h4>What comes next</h4>
+          <p>I will build a repertoire of reliable <strong>primitives</strong>, such as push through clutter, brace in a pipe, or cross from sand to water, that a high-level model can call without reasoning about contact it cannot see. I will extend locomotion to <strong>loco-manipulation</strong>, where the whole body is both the way to move and the tool: a limbless robot that moves through clutter becomes a manipulator when it coils around an object. A foundation model can then plan multi-step tasks, such as clearing a path and then inspecting a pipe, executed only by calling these primitives.</p>
+          <p class="deliver">Deliverable: an open library of mechanically intelligent primitives.</p>
+        </div>
+        <div class="aimmedia">
+          <figure class="panel"><img src="images/research/aim3.webp" width="724" height="726" alt="Aim 3 diagram: layers of computation on increasing timescales, from mechanical intelligence through local and meta-level computational intelligence to foundation models." loading="lazy"></figure>
+          <figure class="clip">
+            <video muted loop playsinline preload="none" poster="images/posters/xu2026antenna.jpg" data-src="videos/research/xu2026antenna.mp4"></video>
+            <figcaption>Tactile antennae let a multi-legged robot sense contact and steer through confined, cluttered spaces <a class="cite" href="index.html#pub-xu2026antenna">IROS 2026</a></figcaption>
+          </figure>
+          <figure class="clip">
+            <video muted loop playsinline preload="none" poster="images/posters/sartoretti2021autonomous.jpg" data-src="videos/research/sartoretti2021autonomous.mp4"></video>
+            <figcaption>A snake robot navigates a dense peg field autonomously, choosing its direction of travel from onboard visual estimates of the environment <a class="cite" href="index.html#pub-sartoretti2021autonomous">ICRA 2021</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- Vision -->
+    <article class="vision" id="vision">
+      <h3>Science and engineering, in both directions</h3>
+      <div class="visgrid">
+        <div>
+          <p><strong>Insights become systems.</strong> Principles from biology, physics, and mathematics power the design, control, and field deployment of my robots.</p>
+          <p><strong>Robots become experiments.</strong> My robots have reproduced how nematodes move through clutter <a class="cite" href="index.html#pub-wang2023mechanical">Science Robotics 2023</a>, revealed a localization transition in disordered terrain <a class="cite" href="index.html#pub-pierce2026aubry">PNAS 2026</a>, and shown how a body can move in the curved space near a black hole <a class="cite" href="index.html#pub-li2022robotic">PNAS 2022</a>.</p>
+          <p>The program is general by design. In the first five years my lab will run two tracks in parallel: on highly redundant limbless and multi-legged robots, where I have the most experience, we will find the first design rules; on general-purpose platforms such as quadrupeds, humanoids, and manipulators, we will apply the same approach from the start. Later years carry it to medical robots at smaller scales and to robots designed from scratch for amphibious, subterranean, and other extreme environments, so that robots of every kind can reach places humans cannot.</p>
+        </div>
+        <figure class="visfig"><button type="button" class="zoom" data-src="images/research/vision.webp" data-alt="Research program: science (biology, physics, mathematics) and engineering (design, control, deployment on limbless, multi-legged, wheel-legged, humanoid, quadruped, manipulator and new robots) linked by the three aims" aria-label="Enlarge research program figure"><img src="images/research/vision.webp" width="1323" height="518" alt="Research program diagram: insights from biology, physics, and mathematics become engineering systems, and robots become experiments, linked by Aims 1, 2, and 3." loading="lazy"></button></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Tianyu Wang, CRAB Lab, School of Physics, Georgia Institute of Technology, 837 State St NW, Atlanta, GA 30332. <a href="mailto:tianyuwang@gatech.edu">tianyuwang@gatech.edu</a></p>
+    <p>Last updated December 2026.</p>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged figure">
+  <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
+  <img alt="">
+</dialog>
+<script src="assets/site.js?v=20261214b" defer></script>
+</body>
+</html>
